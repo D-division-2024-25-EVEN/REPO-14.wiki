@@ -1,4 +1,1 @@
-| **Team 14** |
-|--|
-| **Need Statement : Mechanisms Bot** |
-| **Guided by : Deepa Betageri** |
+![image](https://github.com/user-attachments/assets/0b6e61b9-823f-4bdf-8b97-03e87a03be40)
