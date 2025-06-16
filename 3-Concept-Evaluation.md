@@ -15,3 +15,16 @@
 
 
 # 3.3 SELECTED DESIGN:
+
+
+
+
+
+
+# 3.4 FUNCTION CLUSTERING:
+![Screenshot 2025-06-16 223641](https://github.com/user-attachments/assets/390d680f-b69c-485c-bf70-01e239bb1398)
+
+
+
+# 3.5 INTERACTION BETWEEN SUBSYSTEM
+![Screenshot 2025-06-16 223734](https://github.com/user-attachments/assets/48c72e6f-54b7-4394-adf0-0cf757046ea7)
