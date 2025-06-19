@@ -17,6 +17,7 @@
 # 3.3 SELECTED DESIGN:
 
 
+![WhatsApp Image 2025-06-17 at 18 24 52_a20971a1](https://github.com/user-attachments/assets/ae68bd68-3bb3-4257-8ce6-90bef93a5ec3)
 
 
 
