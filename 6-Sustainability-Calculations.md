@@ -3,6 +3,7 @@
 ## Embodied Energy
 
 
+![WhatsApp Image 2025-06-20 at 00 26 22_8cb9a2fd](https://github.com/user-attachments/assets/b75d8282-c4ed-4afb-9546-f3bf860244e6)
 
 
 
